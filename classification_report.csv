@@ -1,0 +1,123 @@
+,precision,recall,f1-score,support
+acorn woodpecker,0.0,0.0,0.0,38.0
+american badger,1.0,0.356,0.525,45.0
+american crow,0.25,0.02,0.036,51.0
+american robin,1.0,0.267,0.421,45.0
+animal,0.0,0.0,0.0,0.0
+anseriformes order,0.0,0.0,0.0,0.0
+argentine gray fox,0.0,0.0,0.0,0.0
+artiodactyla order,0.0,0.0,0.0,0.0
+barn owl,0.0,0.0,0.0,44.0
+bird,0.0,0.0,0.0,0.0
+black bear,1.0,0.614,0.761,44.0
+black woodpecker,0.0,0.0,0.0,0.0
+black-tailed jackrabbit,1.0,0.479,0.648,48.0
+blank,0.0,0.0,0.0,0.0
+bobcat,0.925,0.919,0.922,135.0
+brown bear,0.0,0.0,0.0,0.0
+brush rabbit,0.25,0.023,0.042,44.0
+burrowing owl,0.0,0.0,0.0,11.0
+california ground squirrel,0.0,0.0,0.0,0.0
+california quail,1.0,0.255,0.406,55.0
+california scrub-jay,0.0,0.0,0.0,0.0
+california thrasher,0.0,0.0,0.0,44.0
+california towhee,0.0,0.0,0.0,43.0
+callipepla species,0.0,0.0,0.0,0.0
+canada goose,0.0,0.0,0.0,16.0
+canine family,0.0,0.0,0.0,0.0
+canis species,0.0,0.0,0.0,0.0
+cape hare,0.0,0.0,0.0,0.0
+carnivorous mammal,0.0,0.0,0.0,0.0
+cat family,0.0,0.0,0.0,0.0
+cathartidae family,0.0,0.0,0.0,0.0
+cattle,0.864,0.981,0.919,52.0
+cervidae family,0.0,0.0,0.0,0.0
+cervus species,0.0,0.0,0.0,0.0
+colaptes species,0.0,0.0,0.0,0.0
+columbidae family,0.0,0.0,0.0,0.0
+columbiformes order,0.0,0.0,0.0,0.0
+common raven,0.0,0.0,0.0,44.0
+common woodpigeon,0.0,0.0,0.0,0.0
+corvidae family,0.0,0.0,0.0,0.0
+corvus species,0.0,0.0,0.0,0.0
+cottontail rabbit,0.0,0.0,0.0,43.0
+coyote,0.892,0.892,0.892,102.0
+cyanocitta species,0.0,0.0,0.0,0.0
+dark-eyed junco,1.0,0.159,0.275,44.0
+domestic cat,0.0,0.0,0.0,3.0
+domestic dog,0.75,0.167,0.273,18.0
+domestic horse,0.0,0.0,0.0,1.0
+eastern chipmunk,0.0,0.0,0.0,0.0
+eastern cottontail,0.0,0.0,0.0,0.0
+eastern fox squirrel,0.0,0.0,0.0,0.0
+eastern grey squirrel,0.581,0.556,0.568,45.0
+elk,0.0,0.0,0.0,0.0
+eurasian badger,0.0,0.0,0.0,0.0
+eurasian red squirrel,0.0,0.0,0.0,0.0
+european hare,0.0,0.0,0.0,0.0
+european rabbit,0.0,0.0,0.0,0.0
+galliformes order,0.0,0.0,0.0,0.0
+gambel's quail,0.0,0.0,0.0,0.0
+golden eagle,0.0,0.0,0.0,0.0
+gray fox,0.981,0.897,0.937,175.0
+great horned owl,0.0,0.0,0.0,32.0
+grey wolf,0.0,0.0,0.0,0.0
+hispaniolan palm crow,0.0,0.0,0.0,0.0
+lagomorpha order,0.0,0.0,0.0,0.0
+lepus species,0.0,0.0,0.0,0.0
+lynx species,0.0,0.0,0.0,0.0
+mammal,0.0,0.0,0.0,0.0
+mephitis species,0.0,0.0,0.0,0.0
+merriam's chipmunk,0.0,0.0,0.0,45.0
+mourning dove,1.0,0.133,0.235,45.0
+mule deer,0.984,0.801,0.883,306.0
+neotamias species,0.0,0.0,0.0,0.0
+no cv result,0.0,0.0,0.0,0.0
+northern band-tailed pigeon,0.0,0.0,0.0,31.0
+northern flicker,1.0,0.147,0.256,34.0
+northern palawan tree squirrel,0.0,0.0,0.0,0.0
+odocoileus species,0.0,0.0,0.0,0.0
+odontophoridae family,0.0,0.0,0.0,0.0
+otospermophilus species,0.0,0.0,0.0,0.0
+owl,0.0,0.0,0.0,0.0
+passeriformes order,0.0,0.0,0.0,0.0
+pel's fishing-owl,0.0,0.0,0.0,0.0
+phasianidae family,0.0,0.0,0.0,0.0
+puma,1.0,0.804,0.891,56.0
+rabbit and hare family,0.0,0.0,0.0,0.0
+raccoon,0.93,0.93,0.93,57.0
+red deer,0.0,0.0,0.0,0.0
+red fox,0.0,0.0,0.0,11.0
+red-shouldered hawk,0.0,0.0,0.0,17.0
+red-tailed hawk,0.0,0.0,0.0,1.0
+river otter,0.0,0.0,0.0,3.0
+rodent,0.0,0.0,0.0,0.0
+sambar,0.0,0.0,0.0,0.0
+sciuridae family,0.0,0.0,0.0,0.0
+sciurus species,0.0,0.0,0.0,0.0
+skunk family,0.0,0.0,0.0,0.0
+spilogale species,0.0,0.0,0.0,0.0
+spotted skunk,0.0,0.0,0.0,44.0
+spotted towhee,0.0,0.0,0.0,32.0
+steller's jay,0.731,0.432,0.543,44.0
+strigidae family,0.0,0.0,0.0,0.0
+striped skunk,0.98,0.817,0.891,60.0
+sus species,0.0,0.0,0.0,0.0
+sylvilagus species,0.0,0.0,0.0,0.0
+tule elk,0.0,0.0,0.0,44.0
+turdus species,0.0,0.0,0.0,0.0
+turkey,0.745,0.959,0.838,73.0
+turkey vulture,1.0,0.205,0.34,44.0
+ursus species,0.0,0.0,0.0,0.0
+virginia opossum,1.0,0.923,0.96,52.0
+weasel family,0.0,0.0,0.0,0.0
+western blue bird,0.0,0.0,0.0,9.0
+western grey squirrel,0.826,0.388,0.528,49.0
+western screech owl,0.0,0.0,0.0,41.0
+western scrub-jay,0.0,0.0,0.0,43.0
+western spotted skunk,0.0,0.0,0.0,0.0
+white-tailed deer,0.0,0.0,0.0,0.0
+wild boar,0.909,0.862,0.885,58.0
+accuracy,0.483,0.483,0.483,0.483
+macro avg,0.19,0.117,0.133,2421.0
+weighted avg,0.661,0.483,0.527,2421.0
